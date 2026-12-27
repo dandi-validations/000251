@@ -1,0 +1,1134 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-27T13:46:28+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-27T13:46:28+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000251 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000251 --output ./derivatives bash './code/run.sh' '.' '000251' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000251/draft/dandiset.yaml?versionId=_VFjFVIFqBDwOOxVje10LD0yG3qnOLPN'"...
+2026-12-27T13:46:28+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000251 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-282/sub-282_ses-Ca-VS-VR-CLOOP-PATTERN-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-249/sub-249_ses-Ca-VS-VR-TP-BTW-TRACKS-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-282/sub-282_ses-Ca-VS-VR-CLOOP-SOLID-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-213/sub-213_ses-DAsensor-VS-VR-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-215/sub-215_ses-DAsensor-VS-VR-SPD-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-283/sub-283_ses-Ca-VS-VR-CLOOP-SOLID-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-137/sub-137_ses-Ca-VS-VR-TP-PAUSE-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-139/sub-139_ses-Ca-VS-VR-SPD-13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-140/sub-140_ses-Ca-VS-MB-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-140/sub-140_ses-Ca-VS-MB-SPD-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-67.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-213/sub-213_ses-DAsensor-VS-VR-SPD-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-214/sub-214_ses-DAsensor-VS-VR-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-271/sub-271_ses-Ca-VS-VR-CLOOP-PATTERN-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-249/sub-249_ses-Ca-VS-VR-BWD-TP-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-278/sub-278_ses-Ca-VS-VR-CLOOP-SOLID-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-215/sub-215_ses-DAsensor-VS-VR-TP-PAUSE-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-241/sub-241_ses-Ca-VS-VR-BWD-TP-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-137/sub-137_ses-Ca-VS-VR-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-137/sub-137_ses-Ca-VS-VR-SPD-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-108/sub-108_ses-Ca-VS-VR-SPD-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-108/sub-108_ses-Ca-VS-VR-THREE-TP-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-139/sub-139_ses-Ca-VS-VR-13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-139/sub-139_ses-Ca-VS-VR-THREE-TP-13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-213/sub-213_ses-DAsensor-VS-VR-THREE-TP-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-214/sub-214_ses-DAsensor-VS-VR-TP-PAUSE-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-213/sub-213_ses-DAsensor-VS-VR-TP-PAUSE-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-214/sub-214_ses-DAsensor-VS-VR-THREE-TP-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-214/sub-214_ses-DAsensor-VS-VR-SPD-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-249/sub-249_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-276/sub-276_ses-Ca-VS-VR-BTW-TRACKS-REWSIZE-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-215/sub-215_ses-DAsensor-VS-VR-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-241/sub-241_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-137/sub-137_ses-Ca-VS-VR-THREE-TP-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-139/sub-139_ses-Ca-VS-MB-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-139/sub-139_ses-Ca-VS-MB-THREE-TP-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-139/sub-139_ses-Ca-VS-MB-SPD-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-139/sub-139_ses-Ca-VS-MB-TP-PAUSE-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-139/sub-139_ses-Ca-VS-VR-TP-PAUSE-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-276/sub-276_ses-Ca-VS-VR-DYNSPD-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-278/sub-278_ses-Ca-VS-VR-CLOOP-PATTERN-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-215/sub-215_ses-DAsensor-VS-VR-THREE-TP-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-277/sub-277_ses-Ca-VS-VR-DYNSPD-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-241/sub-241_ses-Ca-VS-VR-TP-BTW-TRACKS-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-283/sub-283_ses-Ca-VS-VR-CLOOP-PATTERN-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-108/sub-108_ses-Ca-VS-VR-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-140/sub-140_ses-Ca-VS-VR-THREE-TP-14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-140/sub-140_ses-Ca-VS-MB-TP-PAUSE-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-140/sub-140_ses-Ca-VS-VR-14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-61.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-65.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-146/sub-146_ses-Ca-VS-VR-16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-146/sub-146_ses-Ca-VS-MB-TP-PAUSE-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-124/sub-124_ses-Ca-VS-MB-SPD-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3021/sub-3021_ses-SU-VR-ALL-TP-15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3021/sub-3021_ses-SU-VR-ALL-TP-16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3021/sub-3021_ses-SU-VR-OL-17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3021/sub-3021_ses-SU-VR-OL-18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3021/sub-3021_ses-SU-VR-ALL-SPD-16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-140/sub-140_ses-Ca-VS-VR-SPD-14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-62.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-140/sub-140_ses-Ca-VS-VR-TP-PAUSE-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-140/sub-140_ses-Ca-VS-MB-THREE-TP-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-63.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-59.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-66.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-64.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-SPD-53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-68.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-TP-48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-146/sub-146_ses-Ca-VS-MB-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-146/sub-146_ses-Ca-VS-MB-SPD-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-124/sub-124_ses-Ca-VS-VR-SPD-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-124/sub-124_ses-Ca-VS-VR-THREE-TP-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-124/sub-124_ses-Ca-VS-MB-TP-PAUSE-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3021/sub-3021_ses-SU-VR-ALL-SPD-15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-123/sub-123_ses-Ca-VS-VR-THREE-TP-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-123/sub-123_ses-Ca-VS-MB-THREE-TP-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3017/sub-3017_ses-SU-VR-OL-16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-253/sub-253_ses-Ca-VS-VR-BWD-TP-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-112/sub-112_ses-Ca-VS-VR-SPD-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-209/sub-209_ses-DAsensor-VS-VR-TP-PAUSE-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-209/sub-209_ses-DAsensor-VS-VR-THREE-TP-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-209/sub-209_ses-DAsensor-VS-VR-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-243/sub-243_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-217/sub-217_ses-DAsensor-VS-VR-TP-PAUSE-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-217/sub-217_ses-DAsensor-VS-VR-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-56.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-146/sub-146_ses-Ca-VS-MB-THREE-TP-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-124/sub-124_ses-Ca-VS-VR-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-124/sub-124_ses-Ca-VS-MB-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-124/sub-124_ses-Ca-VS-VR-TP-PAUSE-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-123/sub-123_ses-Ca-VS-VR-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-112/sub-112_ses-Ca-VS-VR-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3017/sub-3017_ses-SU-VR-ALL-SPD-14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-253/sub-253_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-253/sub-253_ses-Ca-VS-VR-TP-BTW-TRACKS-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-209/sub-209_ses-DAsensor-VS-VR-SPD-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-81/sub-81_ses-Ca-VS-VR-SPD-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-244/sub-244_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-81/sub-81_ses-Ca-VS-MB-SPD-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-288/sub-288_ses-Ca-VS-VR-CLOOP-PATTERN-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-244/sub-244_ses-Ca-VS-VR-TP-BTW-TRACKS-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-243/sub-243_ses-Ca-VS-VR-BWD-TP-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-210/sub-210_ses-DAsensor-VS-VR-TP-PAUSE-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-219/sub-219_ses-DAsensor-VS-VR-SPD-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-219/sub-219_ses-DAsensor-VS-VR-THREE-TP-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-OL-57.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3045/sub-3045_ses-SU-VR-ALL-OL-52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-55.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-OL-46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-OL-17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-SPD-40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3044/sub-3044_ses-SU-VR-ALL-TP-19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-124/sub-124_ses-Ca-VS-MB-THREE-TP-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3021/sub-3021_ses-SU-VR-ALL-OL-15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3021/sub-3021_ses-SU-VR-ALL-OL-16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-123/sub-123_ses-Ca-VS-MB-SPD-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3017/sub-3017_ses-SU-VR-ALL-TP-14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-288/sub-288_ses-Ca-VS-VR-CLOOP-SOLID-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-217/sub-217_ses-DAsensor-VS-VR-THREE-TP-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-210/sub-210_ses-DAsensor-VS-VR-THREE-TP-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-219/sub-219_ses-DAsensor-VS-VR-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-245/sub-245_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-123/sub-123_ses-Ca-VS-MB-TP-PAUSE-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-123/sub-123_ses-Ca-VS-VR-SPD-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-123/sub-123_ses-Ca-VS-VR-TP-PAUSE-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-123/sub-123_ses-Ca-VS-MB-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3017/sub-3017_ses-SU-VR-ALL-OL-14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-112/sub-112_ses-Ca-VS-VR-THREE-TP-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-81/sub-81_ses-Ca-VS-VR-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-81/sub-81_ses-Ca-VS-MB-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-272/sub-272_ses-Ca-VS-VR-DYNSPD-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-272/sub-272_ses-Ca-VS-VR-BTW-TRACKS-REWSIZE-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-81/sub-81_ses-Ca-VS-VR-THREE-TP-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-244/sub-244_ses-Ca-VS-VR-BWD-TP-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-243/sub-243_ses-Ca-VS-VR-TP-BTW-TRACKS-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-210/sub-210_ses-DAsensor-VS-VR-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-245/sub-245_ses-Ca-VS-VR-TP-BTW-TRACKS-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-218/sub-218_ses-DAsensor-VS-VR-SPD-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-68.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-211/sub-211_ses-DAsensor-VS-VR-THREE-TP-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-211/sub-211_ses-DAsensor-VS-VR-SPD-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-70.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-69.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-62.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-63.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-75.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-101.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-102.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-94.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-91.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-81.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-86.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-92.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-63.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-76.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-62.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-78.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-76.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-75.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-73.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-71.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-70.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-70.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-OL-76.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-ALL-OL-60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-ALL-OL-59.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-134/sub-134_ses-Ca-VS-VR-TP-PAUSE-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-132/sub-132_ses-Ca-VS-MB-SPD-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-132/sub-132_ses-Ca-VS-VR-TP-PAUSE-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-128/sub-128_ses-Ca-VS-MB-TP-PAUSE-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-217/sub-217_ses-DAsensor-VS-VR-SPD-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-210/sub-210_ses-DAsensor-VS-VR-SPD-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-219/sub-219_ses-DAsensor-VS-VR-TP-PAUSE-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-280/sub-280_ses-Ca-VS-VR-CLOOP-PATTERN-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-218/sub-218_ses-DAsensor-VS-VR-THREE-TP-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-64.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-68.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-78.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-74.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-100.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-98.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-82.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-95.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-85.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-90.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-79.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-87.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-75.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-77.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-74.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-67.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-63.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-64.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-66.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-65.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-71.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-134/sub-134_ses-Ca-VS-VR-THREE-TP-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-134/sub-134_ses-Ca-VS-VR-SPD-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-133/sub-133_ses-Ca-VS-VR-THREE-TP-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-132/sub-132_ses-Ca-VS-MB-THREE-TP-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-159/sub-159_ses-DAsensor-VS-VR-TP-PAUSE-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-128/sub-128_ses-Ca-VS-VR-TP-PAUSE-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-128/sub-128_ses-Ca-VS-MB-THREE-TP-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-110/sub-110_ses-Ca-VS-VR-SPD-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-245/sub-245_ses-Ca-VS-VR-BWD-TP-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-280/sub-280_ses-Ca-VS-VR-CLOOP-SOLID-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-218/sub-218_ses-DAsensor-VS-VR-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-211/sub-211_ses-DAsensor-VS-VR-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-71.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-69.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-65.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-67.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-66.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-77.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-78.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-89.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-99.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-83.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-97.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-96.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-84.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-93.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-61.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-62.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-77.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-65.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-64.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-68.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-67.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-ALL-TP-59.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-ALL-TP-60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-ALL-SPD-60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-OL-78.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-133/sub-133_ses-Ca-VS-MB-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-133/sub-133_ses-Ca-VS-VR-TP-PAUSE-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-133/sub-133_ses-Ca-VS-VR-SPD-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-132/sub-132_ses-Ca-VS-VR-THREE-TP-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-132/sub-132_ses-Ca-VS-VR-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-128/sub-128_ses-Ca-VS-VR-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-128/sub-128_ses-Ca-VS-VR-SPD-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-128/sub-128_ses-Ca-VS-VR-THREE-TP-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-110/sub-110_ses-Ca-VS-VR-THREE-TP-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-SPD-58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-OL-56.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-OL-57.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-OL-73.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-OL-72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-SPD-56.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-143/sub-143_ses-Ca-VS-VR-SPD-15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-143/sub-143_ses-Ca-VS-VR-THREE-TP-15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-273/sub-273_ses-Ca-VS-VR-BTW-TRACKS-REWSIZE-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-245/sub-245_ses-Ca-VS-VR-DYNSPD-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-218/sub-218_ses-DAsensor-VS-VR-TP-PAUSE-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-211/sub-211_ses-DAsensor-VS-VR-TP-PAUSE-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-73.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-76.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-61.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-88.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-OL-80.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-74.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-61.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-SPD-66.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-OL-73.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3054/sub-3054_ses-SU-VR-ALL-TP-69.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-ALL-SPD-59.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3053/sub-3053_ses-SU-VR-OL-77.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-134/sub-134_ses-Ca-VS-VR-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-133/sub-133_ses-Ca-VS-VR-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-159/sub-159_ses-DAsensor-VS-VR-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-159/sub-159_ses-DAsensor-VS-VR-SPD-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-132/sub-132_ses-Ca-VS-VR-SPD-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-132/sub-132_ses-Ca-VS-MB-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-132/sub-132_ses-Ca-VS-MB-TP-PAUSE-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-110/sub-110_ses-Ca-VS-MB-SPD-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-110/sub-110_ses-Ca-VS-MB-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-TP-58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-OL-70.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-SPD-57.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-TP-56.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-OL-58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-128/sub-128_ses-Ca-VS-MB-SPD-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-128/sub-128_ses-Ca-VS-MB-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-SPD-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-OL-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-OL-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3015/sub-3015_ses-SU-VR-ALL-TP-6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-OL-55.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-110/sub-110_ses-Ca-VS-MB-THREE-TP-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-110/sub-110_ses-Ca-VS-VR-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-OL-71.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-OL-75.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-TP-57.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-143/sub-143_ses-Ca-VS-MB-THREE-TP-9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-OL-74.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-SPD-55.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3048/sub-3048_ses-SU-VR-ALL-TP-55.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-143/sub-143_ses-Ca-VS-MB-SPD-10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-143/sub-143_ses-Ca-VS-MB-TP-PAUSE-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-127/sub-127_ses-Ca-VS-VR-THREE-TP-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3014/sub-3014_ses-SU-VR-ALL-OL-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-269/sub-269_ses-Ca-VS-VR-BTW-TRACKS-REWSIZE-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-143/sub-143_ses-Ca-VS-MB-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-143/sub-143_ses-Ca-VS-VR-15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-143/sub-143_ses-Ca-VS-VR-TP-PAUSE-11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-127/sub-127_ses-Ca-VS-VR-SPD-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-127/sub-127_ses-Ca-VS-MB-TP-PAUSE-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-127/sub-127_ses-Ca-VS-VR-7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3014/sub-3014_ses-SU-VR-OL-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3047/sub-3047_ses-SU-VR-ALL-OL-54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3014/sub-3014_ses-SU-VR-ALL-TP-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3047/sub-3047_ses-SU-VR-ALL-SPD-54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3047/sub-3047_ses-SU-VR-ALL-TP-54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-269/sub-269_ses-Ca-VS-VR-DYNSPD-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-127/sub-127_ses-Ca-VS-MB-SPD-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-127/sub-127_ses-Ca-VS-MB-THREE-TP-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3047/sub-3047_ses-SU-VR-OL-69.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-127/sub-127_ses-Ca-VS-MB-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-127/sub-127_ses-Ca-VS-VR-TP-PAUSE-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3014/sub-3014_ses-SU-VR-OL-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000251/sub-3014/sub-3014_ses-SU-VR-ALL-SPD-1.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 511)
+Registered 511 of 511 files with their S3 URLs (none downloaded).
+Left out 2 files that the manifest gives no SHA-256 digest. Each is reported as an error.
+=== Validating Dandiset 000251 (--missing-file-content=stream, -J 8) ===
+2026-12-27 13:46:37,671 [    INFO] Validating 511 files
+2026-12-27 13:46:50,797 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:46:50,875 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:46:51,237 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:46:52,136 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:46:52,413 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:46:52,440 [    INFO] [1/511] sub-276/sub-276_ses-Ca-VS-VR-BTW-TRACKS-REWSIZE-4.nwb: 3 issues
+2026-12-27 13:46:52,440 [    INFO] [2/511] sub-276/sub-276_ses-Ca-VS-VR-DYNSPD-4.nwb: 3 issues
+2026-12-27 13:46:52,536 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:46:52,903 [    INFO] [3/511] sub-245/sub-245_ses-Ca-VS-VR-TP-BTW-TRACKS-4.nwb: 3 issues
+2026-12-27 13:46:53,284 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:46:53,467 [    INFO] [4/511] sub-245/sub-245_ses-Ca-VS-VR-BWD-TP-4.nwb: 3 issues
+2026-12-27 13:46:53,508 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:46:53,726 [    INFO] [5/511] sub-245/sub-245_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-4.nwb: 3 issues
+2026-12-27 13:46:53,976 [    INFO] [6/511] sub-245/sub-245_ses-Ca-VS-VR-DYNSPD-1.nwb: 3 issues
+2026-12-27 13:46:54,566 [    INFO] [7/511] sub-134/sub-134_ses-Ca-VS-VR-TP-PAUSE-7.nwb: 3 issues
+2026-12-27 13:46:54,797 [    INFO] [8/511] sub-134/sub-134_ses-Ca-VS-VR-SPD-11.nwb: 3 issues
+2026-12-27 13:46:56,589 [    INFO] [9/511] sub-134/sub-134_ses-Ca-VS-VR-THREE-TP-11.nwb: 3 issues
+2026-12-27 13:46:57,600 [    INFO] [10/511] sub-134/sub-134_ses-Ca-VS-VR-11.nwb: 3 issues
+2026-12-27 13:46:57,671 [    INFO] [11/511] sub-81/sub-81_ses-Ca-VS-MB-1.nwb: 3 issues
+2026-12-27 13:46:58,211 [    INFO] [12/511] sub-81/sub-81_ses-Ca-VS-VR-1.nwb: 3 issues
+2026-12-27 13:46:58,602 [    INFO] [13/511] sub-81/sub-81_ses-Ca-VS-VR-THREE-TP-1.nwb: 3 issues
+2026-12-27 13:46:58,781 [    INFO] [14/511] sub-81/sub-81_ses-Ca-VS-MB-SPD-1.nwb: 3 issues
+2026-12-27 13:46:59,555 [    INFO] [15/511] sub-81/sub-81_ses-Ca-VS-VR-SPD-1.nwb: 3 issues
+2026-12-27 13:46:59,978 [    INFO] [16/511] sub-280/sub-280_ses-Ca-VS-VR-CLOOP-SOLID-3.nwb: 3 issues
+2026-12-27 13:47:01,322 [    INFO] [17/511] sub-280/sub-280_ses-Ca-VS-VR-CLOOP-PATTERN-3.nwb: 3 issues
+2026-12-27 13:47:02,224 [    INFO] [18/511] sub-3014/sub-3014_ses-SU-VR-ALL-SPD-1.nwb: 4 issues
+2026-12-27 13:47:03,122 [    INFO] [19/511] sub-3014/sub-3014_ses-SU-VR-OL-1.nwb: 4 issues
+2026-12-27 13:47:03,130 [    INFO] [20/511] sub-3014/sub-3014_ses-SU-VR-ALL-TP-1.nwb: 4 issues
+2026-12-27 13:47:03,225 [    INFO] [21/511] sub-3014/sub-3014_ses-SU-VR-ALL-OL-1.nwb: 4 issues
+2026-12-27 13:47:03,928 [    INFO] [22/511] sub-3014/sub-3014_ses-SU-VR-OL-2.nwb: 4 issues
+2026-12-27 13:47:04,615 [    INFO] [23/511] sub-210/sub-210_ses-DAsensor-VS-VR-3.nwb: 3 issues
+2026-12-27 13:47:04,762 [    INFO] [24/511] sub-210/sub-210_ses-DAsensor-VS-VR-TP-PAUSE-3.nwb: 3 issues
+2026-12-27 13:47:06,168 [    INFO] [25/511] sub-210/sub-210_ses-DAsensor-VS-VR-THREE-TP-2.nwb: 3 issues
+2026-12-27 13:47:06,986 [    INFO] [26/511] sub-210/sub-210_ses-DAsensor-VS-VR-SPD-3.nwb: 3 issues
+2026-12-27 13:47:07,900 [    INFO] [27/511] sub-137/sub-137_ses-Ca-VS-VR-SPD-12.nwb: 3 issues
+2026-12-27 13:47:08,045 [    INFO] [28/511] sub-137/sub-137_ses-Ca-VS-VR-12.nwb: 3 issues
+2026-12-27 13:47:08,747 [    INFO] [29/511] sub-137/sub-137_ses-Ca-VS-VR-TP-PAUSE-8.nwb: 3 issues
+2026-12-27 13:47:08,757 [    INFO] [30/511] sub-137/sub-137_ses-Ca-VS-VR-THREE-TP-12.nwb: 3 issues
+2026-12-27 13:47:09,584 [    INFO] [31/511] sub-243/sub-243_ses-Ca-VS-VR-BWD-TP-2.nwb: 3 issues
+2026-12-27 13:47:09,721 [    INFO] [32/511] sub-243/sub-243_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-2.nwb: 3 issues
+2026-12-27 13:47:11,839 [    INFO] [33/511] sub-243/sub-243_ses-Ca-VS-VR-TP-BTW-TRACKS-2.nwb: 3 issues
+2026-12-27 13:47:12,233 [    INFO] [34/511] sub-146/sub-146_ses-Ca-VS-MB-TP-PAUSE-9.nwb: 3 issues
+2026-12-27 13:47:13,152 [    INFO] [35/511] sub-146/sub-146_ses-Ca-VS-MB-THREE-TP-10.nwb: 3 issues
+2026-12-27 13:47:13,670 [    INFO] [36/511] sub-146/sub-146_ses-Ca-VS-VR-16.nwb: 3 issues
+2026-12-27 13:47:13,702 [    INFO] [37/511] sub-146/sub-146_ses-Ca-VS-MB-SPD-11.nwb: 3 issues
+2026-12-27 13:47:13,962 [    INFO] [38/511] sub-146/sub-146_ses-Ca-VS-MB-12.nwb: 3 issues
+2026-12-27 13:47:14,869 [    INFO] [39/511] sub-219/sub-219_ses-DAsensor-VS-VR-SPD-10.nwb: 3 issues
+2026-12-27 13:47:14,919 [    INFO] [40/511] sub-219/sub-219_ses-DAsensor-VS-VR-TP-PAUSE-10.nwb: 3 issues
+2026-12-27 13:47:16,777 [    INFO] [41/511] sub-219/sub-219_ses-DAsensor-VS-VR-10.nwb: 3 issues
+2026-12-27 13:47:17,039 [    INFO] [42/511] sub-219/sub-219_ses-DAsensor-VS-VR-THREE-TP-9.nwb: 3 issues
+2026-12-27 13:47:18,007 [    INFO] [43/511] sub-112/sub-112_ses-Ca-VS-VR-THREE-TP-4.nwb: 3 issues
+2026-12-27 13:47:18,121 [    INFO] [44/511] sub-112/sub-112_ses-Ca-VS-VR-SPD-4.nwb: 3 issues
+2026-12-27 13:47:18,552 [    INFO] [45/511] sub-112/sub-112_ses-Ca-VS-VR-4.nwb: 3 issues
+2026-12-27 13:47:18,971 [    INFO] [46/511] sub-123/sub-123_ses-Ca-VS-MB-TP-PAUSE-1.nwb: 3 issues
+2026-12-27 13:47:19,551 [    INFO] [47/511] sub-123/sub-123_ses-Ca-VS-VR-5.nwb: 3 issues
+2026-12-27 13:47:20,061 [    INFO] [48/511] sub-123/sub-123_ses-Ca-VS-MB-3.nwb: 3 issues
+2026-12-27 13:47:21,418 [    INFO] [49/511] sub-123/sub-123_ses-Ca-VS-VR-SPD-5.nwb: 3 issues
+2026-12-27 13:47:22,078 [    INFO] [50/511] sub-123/sub-123_ses-Ca-VS-VR-THREE-TP-5.nwb: 3 issues
+2026-12-27 13:47:22,676 [    INFO] [51/511] sub-123/sub-123_ses-Ca-VS-MB-SPD-3.nwb: 3 issues
+2026-12-27 13:47:23,009 [    INFO] [52/511] sub-123/sub-123_ses-Ca-VS-VR-TP-PAUSE-1.nwb: 3 issues
+2026-12-27 13:47:23,628 [    INFO] [53/511] sub-123/sub-123_ses-Ca-VS-MB-THREE-TP-2.nwb: 3 issues
+2026-12-27 13:47:24,076 [    INFO] [54/511] sub-3021/sub-3021_ses-SU-VR-OL-17.nwb: 4 issues
+2026-12-27 13:47:24,513 [    INFO] [55/511] sub-3021/sub-3021_ses-SU-VR-ALL-TP-15.nwb: 4 issues
+2026-12-27 13:47:25,388 [    INFO] [56/511] sub-3021/sub-3021_ses-SU-VR-ALL-TP-16.nwb: 4 issues
+2026-12-27 13:47:26,210 [    INFO] [57/511] sub-3021/sub-3021_ses-SU-VR-ALL-SPD-16.nwb: 4 issues
+2026-12-27 13:47:27,029 [    INFO] [58/511] sub-3021/sub-3021_ses-SU-VR-OL-18.nwb: 4 issues
+2026-12-27 13:47:27,681 [    INFO] [59/511] sub-3021/sub-3021_ses-SU-VR-ALL-OL-15.nwb: 4 issues
+2026-12-27 13:47:27,990 [    INFO] [60/511] sub-3021/sub-3021_ses-SU-VR-ALL-OL-16.nwb: 4 issues
+2026-12-27 13:47:28,253 [    INFO] [61/511] sub-3021/sub-3021_ses-SU-VR-ALL-SPD-15.nwb: 4 issues
+2026-12-27 13:47:28,951 [    INFO] [62/511] sub-140/sub-140_ses-Ca-VS-MB-SPD-9.nwb: 3 issues
+2026-12-27 13:47:29,513 [    INFO] [63/511] sub-140/sub-140_ses-Ca-VS-VR-THREE-TP-14.nwb: 3 issues
+2026-12-27 13:47:30,345 [    INFO] [64/511] sub-140/sub-140_ses-Ca-VS-MB-THREE-TP-8.nwb: 3 issues
+2026-12-27 13:47:31,166 [    INFO] [65/511] sub-140/sub-140_ses-Ca-VS-VR-SPD-14.nwb: 3 issues
+2026-12-27 13:47:31,837 [    INFO] [66/511] sub-140/sub-140_ses-Ca-VS-VR-TP-PAUSE-10.nwb: 3 issues
+2026-12-27 13:47:32,635 [    INFO] [67/511] sub-140/sub-140_ses-Ca-VS-MB-TP-PAUSE-7.nwb: 3 issues
+2026-12-27 13:47:33,300 [    INFO] [68/511] sub-140/sub-140_ses-Ca-VS-VR-14.nwb: 3 issues
+2026-12-27 13:47:33,465 [    INFO] [69/511] sub-140/sub-140_ses-Ca-VS-MB-10.nwb: 3 issues
+2026-12-27 13:47:33,760 [    INFO] [70/511] sub-277/sub-277_ses-Ca-VS-VR-DYNSPD-5.nwb: 3 issues
+2026-12-27 13:47:34,574 [    INFO] [71/511] sub-143/sub-143_ses-Ca-VS-VR-15.nwb: 3 issues
+2026-12-27 13:47:35,977 [    INFO] [72/511] sub-143/sub-143_ses-Ca-VS-VR-SPD-15.nwb: 3 issues
+2026-12-27 13:47:37,103 [    INFO] [73/511] sub-143/sub-143_ses-Ca-VS-MB-TP-PAUSE-8.nwb: 3 issues
+2026-12-27 13:47:37,856 [    INFO] [74/511] sub-143/sub-143_ses-Ca-VS-VR-THREE-TP-15.nwb: 3 issues
+2026-12-27 13:47:38,589 [    INFO] [75/511] sub-143/sub-143_ses-Ca-VS-VR-TP-PAUSE-11.nwb: 3 issues
+2026-12-27 13:47:39,613 [    INFO] [76/511] sub-143/sub-143_ses-Ca-VS-MB-SPD-10.nwb: 3 issues
+2026-12-27 13:47:39,702 [    INFO] [77/511] sub-143/sub-143_ses-Ca-VS-MB-THREE-TP-9.nwb: 3 issues
+2026-12-27 13:47:40,021 [    INFO] [78/511] sub-269/sub-269_ses-Ca-VS-VR-DYNSPD-2.nwb: 3 issues
+2026-12-27 13:47:40,116 [    INFO] [79/511] sub-143/sub-143_ses-Ca-VS-MB-11.nwb: 3 issues
+2026-12-27 13:47:41,426 [    INFO] [80/511] sub-269/sub-269_ses-Ca-VS-VR-BTW-TRACKS-REWSIZE-1.nwb: 3 issues
+2026-12-27 13:47:42,041 [    INFO] [81/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-28.nwb: 4 issues
+2026-12-27 13:47:42,880 [    INFO] [82/511] sub-3044/sub-3044_ses-SU-VR-OL-50.nwb: 4 issues
+2026-12-27 13:47:43,471 [    INFO] [83/511] sub-3044/sub-3044_ses-SU-VR-OL-43.nwb: 4 issues
+2026-12-27 13:47:44,423 [    INFO] [84/511] sub-3044/sub-3044_ses-SU-VR-OL-33.nwb: 4 issues
+2026-12-27 13:47:44,871 [    INFO] [85/511] sub-3044/sub-3044_ses-SU-VR-OL-45.nwb: 4 issues
+2026-12-27 13:47:45,536 [    INFO] [86/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-31.nwb: 4 issues
+2026-12-27 13:47:45,640 [    INFO] [87/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-36.nwb: 4 issues
+2026-12-27 13:47:46,268 [    INFO] [88/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-23.nwb: 4 issues
+2026-12-27 13:47:47,188 [    INFO] [89/511] sub-3044/sub-3044_ses-SU-VR-OL-21.nwb: 4 issues
+2026-12-27 13:47:48,096 [    INFO] [90/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-40.nwb: 4 issues
+2026-12-27 13:47:48,418 [    INFO] [91/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-21.nwb: 4 issues
+2026-12-27 13:47:49,121 [    INFO] [92/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-30.nwb: 4 issues
+2026-12-27 13:47:49,757 [    INFO] [93/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-22.nwb: 4 issues
+2026-12-27 13:47:50,535 [    INFO] [94/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-34.nwb: 4 issues
+2026-12-27 13:47:50,682 [    INFO] [95/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-30.nwb: 4 issues
+2026-12-27 13:47:51,219 [    INFO] [96/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-38.nwb: 4 issues
+2026-12-27 13:47:51,909 [    INFO] [97/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-33.nwb: 4 issues
+2026-12-27 13:47:52,891 [    INFO] [98/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-17.nwb: 4 issues
+2026-12-27 13:47:53,378 [    INFO] [99/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-38.nwb: 4 issues
+2026-12-27 13:47:53,947 [    INFO] [100/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-38.nwb: 4 issues
+2026-12-27 13:47:54,724 [    INFO] [101/511] sub-3044/sub-3044_ses-SU-VR-OL-25.nwb: 4 issues
+2026-12-27 13:47:55,551 [    INFO] [102/511] sub-3044/sub-3044_ses-SU-VR-OL-51.nwb: 4 issues
+2026-12-27 13:47:55,774 [    INFO] [103/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-26.nwb: 4 issues
+2026-12-27 13:47:55,803 [    INFO] [104/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-23.nwb: 4 issues
+2026-12-27 13:47:56,394 [    INFO] [105/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-41.nwb: 4 issues
+2026-12-27 13:47:57,532 [    INFO] [106/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-19.nwb: 4 issues
+2026-12-27 13:47:57,793 [    INFO] [107/511] sub-3044/sub-3044_ses-SU-VR-OL-36.nwb: 4 issues
+2026-12-27 13:47:58,709 [    INFO] [108/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-20.nwb: 4 issues
+2026-12-27 13:47:59,565 [    INFO] [109/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-41.nwb: 4 issues
+2026-12-27 13:48:00,400 [    INFO] [110/511] sub-3044/sub-3044_ses-SU-VR-OL-35.nwb: 4 issues
+2026-12-27 13:48:00,801 [    INFO] [111/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-23.nwb: 4 issues
+2026-12-27 13:48:00,960 [    INFO] [112/511] sub-3044/sub-3044_ses-SU-VR-OL-44.nwb: 5 issues
+2026-12-27 13:48:01,520 [    INFO] [113/511] sub-3044/sub-3044_ses-SU-VR-OL-30.nwb: 4 issues
+2026-12-27 13:48:02,100 [    INFO] [114/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-39.nwb: 4 issues
+2026-12-27 13:48:02,840 [    INFO] [115/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-18.nwb: 4 issues
+2026-12-27 13:48:04,028 [    INFO] [116/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-35.nwb: 4 issues
+2026-12-27 13:48:04,477 [    INFO] [117/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-37.nwb: 4 issues
+2026-12-27 13:48:05,217 [    INFO] [118/511] sub-3044/sub-3044_ses-SU-VR-OL-52.nwb: 4 issues
+2026-12-27 13:48:05,773 [    INFO] [119/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-24.nwb: 4 issues
+2026-12-27 13:48:06,135 [    INFO] [120/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-34.nwb: 4 issues
+2026-12-27 13:48:07,136 [    INFO] [121/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-22.nwb: 4 issues
+2026-12-27 13:48:07,214 [    INFO] [122/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-37.nwb: 5 issues
+2026-12-27 13:48:08,708 [    INFO] [123/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-28.nwb: 5 issues
+2026-12-27 13:48:09,374 [    INFO] [124/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-35.nwb: 4 issues
+2026-12-27 13:48:09,990 [    INFO] [125/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-31.nwb: 4 issues
+2026-12-27 13:48:10,627 [    INFO] [126/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-39.nwb: 4 issues
+2026-12-27 13:48:11,272 [    INFO] [127/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-32.nwb: 4 issues
+2026-12-27 13:48:11,844 [    INFO] [128/511] sub-3044/sub-3044_ses-SU-VR-OL-32.nwb: 5 issues
+2026-12-27 13:48:12,251 [    INFO] [129/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-35.nwb: 4 issues
+2026-12-27 13:48:12,515 [    INFO] [130/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-25.nwb: 4 issues
+2026-12-27 13:48:13,805 [    INFO] [131/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-41.nwb: 4 issues
+2026-12-27 13:48:14,445 [    INFO] [132/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-24.nwb: 4 issues
+2026-12-27 13:48:14,836 [    INFO] [133/511] sub-3044/sub-3044_ses-SU-VR-OL-23.nwb: 4 issues
+2026-12-27 13:48:15,368 [    INFO] [134/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-30.nwb: 4 issues
+2026-12-27 13:48:16,044 [    INFO] [135/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-43.nwb: 4 issues
+2026-12-27 13:48:16,677 [    INFO] [136/511] sub-3044/sub-3044_ses-SU-VR-OL-38.nwb: 4 issues
+2026-12-27 13:48:17,300 [    INFO] [137/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-24.nwb: 4 issues
+2026-12-27 13:48:17,753 [    INFO] [138/511] sub-3044/sub-3044_ses-SU-VR-OL-19.nwb: 4 issues
+2026-12-27 13:48:18,895 [    INFO] [139/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-19.nwb: 4 issues
+2026-12-27 13:48:19,624 [    INFO] [140/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-20.nwb: 4 issues
+2026-12-27 13:48:19,933 [    INFO] [141/511] sub-3044/sub-3044_ses-SU-VR-OL-53.nwb: 4 issues
+2026-12-27 13:48:20,390 [    INFO] [142/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-26.nwb: 4 issues
+2026-12-27 13:48:21,266 [    INFO] [143/511] sub-3044/sub-3044_ses-SU-VR-OL-42.nwb: 4 issues
+2026-12-27 13:48:21,282 [    INFO] [144/511] sub-3044/sub-3044_ses-SU-VR-OL-28.nwb: 4 issues
+2026-12-27 13:48:22,099 [    INFO] [145/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-36.nwb: 4 issues
+2026-12-27 13:48:22,835 [    INFO] [146/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-19.nwb: 4 issues
+2026-12-27 13:48:24,082 [    INFO] [147/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-17.nwb: 4 issues
+2026-12-27 13:48:24,557 [    INFO] [148/511] sub-3044/sub-3044_ses-SU-VR-OL-24.nwb: 4 issues
+2026-12-27 13:48:24,901 [    INFO] [149/511] sub-3044/sub-3044_ses-SU-VR-OL-20.nwb: 4 issues
+2026-12-27 13:48:25,463 [    INFO] [150/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-29.nwb: 4 issues
+2026-12-27 13:48:26,043 [    INFO] [151/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-29.nwb: 4 issues
+2026-12-27 13:48:26,549 [    INFO] [152/511] sub-3044/sub-3044_ses-SU-VR-OL-22.nwb: 5 issues
+2026-12-27 13:48:26,859 [    INFO] [153/511] sub-3044/sub-3044_ses-SU-VR-OL-26.nwb: 4 issues
+2026-12-27 13:48:27,740 [    INFO] [154/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-32.nwb: 5 issues
+2026-12-27 13:48:28,851 [    INFO] [155/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-27.nwb: 5 issues
+2026-12-27 13:48:29,631 [    INFO] [156/511] sub-3044/sub-3044_ses-SU-VR-OL-48.nwb: 4 issues
+2026-12-27 13:48:29,859 [    INFO] [157/511] sub-3044/sub-3044_ses-SU-VR-OL-55.nwb: 4 issues
+2026-12-27 13:48:30,358 [    INFO] [158/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-37.nwb: 4 issues
+2026-12-27 13:48:30,856 [    INFO] [159/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-33.nwb: 4 issues
+2026-12-27 13:48:31,614 [    INFO] [160/511] sub-3044/sub-3044_ses-SU-VR-OL-31.nwb: 4 issues
+2026-12-27 13:48:32,078 [    INFO] [161/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-31.nwb: 4 issues
+2026-12-27 13:48:32,506 [    INFO] [162/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-27.nwb: 5 issues
+2026-12-27 13:48:33,575 [    INFO] [163/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-25.nwb: 4 issues
+2026-12-27 13:48:34,987 [    INFO] [164/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-32.nwb: 4 issues
+2026-12-27 13:48:35,097 [    INFO] [165/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-40.nwb: 4 issues
+2026-12-27 13:48:36,421 [    INFO] [166/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-21.nwb: 4 issues
+2026-12-27 13:48:36,482 [    INFO] [167/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-42.nwb: 4 issues
+2026-12-27 13:48:36,573 [    INFO] [168/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-22.nwb: 4 issues
+2026-12-27 13:48:37,799 [    INFO] [169/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-42.nwb: 4 issues
+2026-12-27 13:48:37,898 [    INFO] [170/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-42.nwb: 4 issues
+2026-12-27 13:48:38,858 [    INFO] [171/511] sub-3044/sub-3044_ses-SU-VR-OL-27.nwb: 4 issues
+2026-12-27 13:48:40,367 [    INFO] [172/511] sub-3044/sub-3044_ses-SU-VR-OL-34.nwb: 4 issues
+2026-12-27 13:48:40,717 [    INFO] [173/511] sub-3044/sub-3044_ses-SU-VR-OL-54.nwb: 4 issues
+2026-12-27 13:48:41,612 [    INFO] [174/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-43.nwb: 4 issues
+2026-12-27 13:48:42,267 [    INFO] [175/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-43.nwb: 4 issues
+2026-12-27 13:48:42,328 [    INFO] [176/511] sub-3044/sub-3044_ses-SU-VR-OL-39.nwb: 4 issues
+2026-12-27 13:48:42,567 [    INFO] [177/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-40.nwb: 4 issues
+2026-12-27 13:48:42,927 [    INFO] [178/511] sub-3044/sub-3044_ses-SU-VR-OL-46.nwb: 4 issues
+2026-12-27 13:48:43,831 [    INFO] [179/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-29.nwb: 4 issues
+2026-12-27 13:48:45,404 [    INFO] [180/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-18.nwb: 5 issues
+2026-12-27 13:48:45,521 [    INFO] [181/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-33.nwb: 4 issues
+2026-12-27 13:48:46,561 [    INFO] [182/511] sub-3044/sub-3044_ses-SU-VR-OL-40.nwb: 4 issues
+2026-12-27 13:48:46,898 [    INFO] [183/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-21.nwb: 4 issues
+2026-12-27 13:48:47,486 [    INFO] [184/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-25.nwb: 4 issues
+2026-12-27 13:48:47,563 [    INFO] [185/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-36.nwb: 4 issues
+2026-12-27 13:48:47,878 [    INFO] [186/511] sub-3044/sub-3044_ses-SU-VR-OL-37.nwb: 4 issues
+2026-12-27 13:48:48,634 [    INFO] [187/511] sub-3044/sub-3044_ses-SU-VR-OL-49.nwb: 4 issues
+2026-12-27 13:48:50,326 [    INFO] [188/511] sub-3044/sub-3044_ses-SU-VR-OL-41.nwb: 4 issues
+2026-12-27 13:48:50,796 [    INFO] [189/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-34.nwb: 4 issues
+2026-12-27 13:48:51,714 [    INFO] [190/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-18.nwb: 4 issues
+2026-12-27 13:48:51,755 [    INFO] [191/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-26.nwb: 4 issues
+2026-12-27 13:48:51,853 [    INFO] [192/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-20.nwb: 4 issues
+2026-12-27 13:48:52,686 [    INFO] [193/511] sub-3044/sub-3044_ses-SU-VR-OL-47.nwb: 4 issues
+2026-12-27 13:48:53,050 [    INFO] [194/511] sub-3044/sub-3044_ses-SU-VR-ALL-TP-28.nwb: 4 issues
+2026-12-27 13:48:53,547 [    INFO] [195/511] sub-3044/sub-3044_ses-SU-VR-OL-29.nwb: 4 issues
+2026-12-27 13:48:55,026 [    INFO] [196/511] sub-3044/sub-3044_ses-SU-VR-ALL-SPD-27.nwb: 4 issues
+2026-12-27 13:48:55,860 [    INFO] [197/511] sub-3044/sub-3044_ses-SU-VR-ALL-OL-39.nwb: 4 issues
+2026-12-27 13:48:56,827 [    INFO] [198/511] sub-3047/sub-3047_ses-SU-VR-OL-69.nwb: 4 issues
+2026-12-27 13:48:56,911 [    INFO] [199/511] sub-3047/sub-3047_ses-SU-VR-ALL-TP-54.nwb: 4 issues
+2026-12-27 13:48:56,981 [    INFO] [200/511] sub-3047/sub-3047_ses-SU-VR-ALL-OL-54.nwb: 4 issues
+2026-12-27 13:48:57,755 [    INFO] [201/511] sub-3047/sub-3047_ses-SU-VR-ALL-SPD-54.nwb: 4 issues
+2026-12-27 13:48:58,097 [    INFO] [202/511] sub-3045/sub-3045_ses-SU-VR-OL-59.nwb: 4 issues
+2026-12-27 13:48:58,369 [    INFO] [203/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-46.nwb: 4 issues
+2026-12-27 13:48:59,758 [    INFO] [204/511] sub-3045/sub-3045_ses-SU-VR-OL-57.nwb: 4 issues
+2026-12-27 13:49:01,103 [    INFO] [205/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-48.nwb: 4 issues
+2026-12-27 13:49:01,854 [    INFO] [206/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-48.nwb: 4 issues
+2026-12-27 13:49:01,858 [    INFO] [207/511] sub-3045/sub-3045_ses-SU-VR-OL-64.nwb: 4 issues
+2026-12-27 13:49:02,165 [    INFO] [208/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-51.nwb: 4 issues
+2026-12-27 13:49:02,669 [    INFO] [209/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-53.nwb: 4 issues
+2026-12-27 13:49:03,393 [    INFO] [210/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-50.nwb: 4 issues
+2026-12-27 13:49:03,600 [    INFO] [211/511] sub-3045/sub-3045_ses-SU-VR-OL-58.nwb: 4 issues
+2026-12-27 13:49:05,211 [    INFO] [212/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-45.nwb: 4 issues
+2026-12-27 13:49:06,819 [    INFO] [213/511] sub-3045/sub-3045_ses-SU-VR-OL-68.nwb: 4 issues
+2026-12-27 13:49:07,003 [    INFO] [214/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-44.nwb: 4 issues
+2026-12-27 13:49:07,647 [    INFO] [215/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-46.nwb: 4 issues
+2026-12-27 13:49:07,754 [    INFO] [216/511] sub-3045/sub-3045_ses-SU-VR-OL-66.nwb: 4 issues
+2026-12-27 13:49:07,781 [    INFO] [217/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-44.nwb: 4 issues
+2026-12-27 13:49:08,362 [    INFO] [218/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-47.nwb: 4 issues
+2026-12-27 13:49:08,650 [    INFO] [219/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-50.nwb: 4 issues
+2026-12-27 13:49:09,887 [    INFO] [220/511] sub-3045/sub-3045_ses-SU-VR-OL-65.nwb: 4 issues
+2026-12-27 13:49:11,947 [    INFO] [221/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-52.nwb: 4 issues
+2026-12-27 13:49:12,001 [    INFO] [222/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-46.nwb: 4 issues
+2026-12-27 13:49:12,681 [    INFO] [223/511] sub-3045/sub-3045_ses-SU-VR-OL-61.nwb: 4 issues
+2026-12-27 13:49:12,708 [    INFO] [224/511] sub-3045/sub-3045_ses-SU-VR-OL-60.nwb: 4 issues
+2026-12-27 13:49:12,979 [    INFO] [225/511] sub-3045/sub-3045_ses-SU-VR-OL-62.nwb: 4 issues
+2026-12-27 13:49:13,471 [    INFO] [226/511] sub-3045/sub-3045_ses-SU-VR-OL-56.nwb: 4 issues
+2026-12-27 13:49:13,827 [    INFO] [227/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-51.nwb: 4 issues
+2026-12-27 13:49:15,040 [    INFO] [228/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-49.nwb: 4 issues
+2026-12-27 13:49:16,548 [    INFO] [229/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-47.nwb: 4 issues
+2026-12-27 13:49:16,565 [    INFO] [230/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-49.nwb: 4 issues
+2026-12-27 13:49:17,635 [    INFO] [231/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-52.nwb: 4 issues
+2026-12-27 13:49:17,794 [    INFO] [232/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-48.nwb: 4 issues
+2026-12-27 13:49:18,208 [    INFO] [233/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-44.nwb: 4 issues
+2026-12-27 13:49:18,404 [    INFO] [234/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-45.nwb: 4 issues
+2026-12-27 13:49:18,985 [    INFO] [235/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-53.nwb: 4 issues
+2026-12-27 13:49:19,589 [    INFO] [236/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-52.nwb: 4 issues
+2026-12-27 13:49:21,112 [    INFO] [237/511] sub-3045/sub-3045_ses-SU-VR-OL-67.nwb: 4 issues
+2026-12-27 13:49:22,126 [    INFO] [238/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-47.nwb: 4 issues
+2026-12-27 13:49:22,725 [    INFO] [239/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-53.nwb: 4 issues
+2026-12-27 13:49:23,034 [    INFO] [240/511] sub-3045/sub-3045_ses-SU-VR-OL-63.nwb: 4 issues
+2026-12-27 13:49:23,546 [    INFO] [241/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-45.nwb: 4 issues
+2026-12-27 13:49:24,006 [    INFO] [242/511] sub-3045/sub-3045_ses-SU-VR-ALL-TP-49.nwb: 4 issues
+2026-12-27 13:49:24,070 [    INFO] [243/511] sub-3045/sub-3045_ses-SU-VR-ALL-OL-51.nwb: 4 issues
+2026-12-27 13:49:24,159 [    INFO] [244/511] sub-3045/sub-3045_ses-SU-VR-ALL-SPD-50.nwb: 4 issues
+2026-12-27 13:49:25,992 [    INFO] [245/511] sub-288/sub-288_ses-Ca-VS-VR-CLOOP-PATTERN-6.nwb: 3 issues
+2026-12-27 13:49:26,966 [    INFO] [246/511] sub-288/sub-288_ses-Ca-VS-VR-CLOOP-SOLID-6.nwb: 3 issues
+2026-12-27 13:49:27,613 [    INFO] [247/511] sub-249/sub-249_ses-Ca-VS-VR-BWD-TP-5.nwb: 3 issues
+2026-12-27 13:49:28,105 [    INFO] [248/511] sub-249/sub-249_ses-Ca-VS-VR-TP-BTW-TRACKS-5.nwb: 3 issues
+2026-12-27 13:49:28,411 [    INFO] [249/511] sub-249/sub-249_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-5.nwb: 3 issues
+2026-12-27 13:49:28,754 [    INFO] [250/511] sub-283/sub-283_ses-Ca-VS-VR-CLOOP-PATTERN-5.nwb: 3 issues
+2026-12-27 13:49:29,290 [    INFO] [251/511] sub-283/sub-283_ses-Ca-VS-VR-CLOOP-SOLID-5.nwb: 3 issues
+2026-12-27 13:49:29,530 [    INFO] [252/511] sub-253/sub-253_ses-Ca-VS-VR-TP-BTW-TRACKS-6.nwb: 3 issues
+2026-12-27 13:49:31,659 [    INFO] [253/511] sub-253/sub-253_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-6.nwb: 3 issues
+2026-12-27 13:49:31,752 [    INFO] [254/511] sub-253/sub-253_ses-Ca-VS-VR-BWD-TP-6.nwb: 3 issues
+2026-12-27 13:49:32,637 [    INFO] [255/511] sub-278/sub-278_ses-Ca-VS-VR-CLOOP-PATTERN-2.nwb: 3 issues
+2026-12-27 13:49:32,663 [    INFO] [256/511] sub-278/sub-278_ses-Ca-VS-VR-CLOOP-SOLID-2.nwb: 3 issues
+2026-12-27 13:49:33,830 [    INFO] [257/511] sub-128/sub-128_ses-Ca-VS-VR-TP-PAUSE-4.nwb: 3 issues
+2026-12-27 13:49:33,948 [    INFO] [258/511] sub-128/sub-128_ses-Ca-VS-MB-6.nwb: 3 issues
+2026-12-27 13:49:34,983 [    INFO] [259/511] sub-128/sub-128_ses-Ca-VS-MB-TP-PAUSE-4.nwb: 3 issues
+2026-12-27 13:49:35,584 [    INFO] [260/511] sub-128/sub-128_ses-Ca-VS-MB-THREE-TP-5.nwb: 3 issues
+2026-12-27 13:49:37,548 [    INFO] [261/511] sub-128/sub-128_ses-Ca-VS-MB-SPD-6.nwb: 3 issues
+2026-12-27 13:49:38,296 [    INFO] [262/511] sub-128/sub-128_ses-Ca-VS-VR-SPD-8.nwb: 3 issues
+2026-12-27 13:49:38,325 [    INFO] [263/511] sub-128/sub-128_ses-Ca-VS-VR-THREE-TP-8.nwb: 3 issues
+2026-12-27 13:49:38,793 [    INFO] [264/511] sub-128/sub-128_ses-Ca-VS-VR-8.nwb: 3 issues
+2026-12-27 13:49:39,399 [    INFO] [265/511] sub-211/sub-211_ses-DAsensor-VS-VR-TP-PAUSE-4.nwb: 3 issues
+2026-12-27 13:49:39,559 [    INFO] [266/511] sub-211/sub-211_ses-DAsensor-VS-VR-4.nwb: 3 issues
+2026-12-27 13:49:40,181 [    INFO] [267/511] sub-211/sub-211_ses-DAsensor-VS-VR-SPD-4.nwb: 3 issues
+2026-12-27 13:49:40,940 [    INFO] [268/511] sub-211/sub-211_ses-DAsensor-VS-VR-THREE-TP-3.nwb: 3 issues
+2026-12-27 13:49:42,315 [    INFO] [269/511] sub-110/sub-110_ses-Ca-VS-VR-SPD-3.nwb: 3 issues
+2026-12-27 13:49:43,178 [    INFO] [270/511] sub-110/sub-110_ses-Ca-VS-VR-THREE-TP-3.nwb: 3 issues
+2026-12-27 13:49:43,754 [    INFO] [271/511] sub-110/sub-110_ses-Ca-VS-VR-3.nwb: 3 issues
+2026-12-27 13:49:44,043 [    INFO] [272/511] sub-110/sub-110_ses-Ca-VS-MB-SPD-2.nwb: 3 issues
+2026-12-27 13:49:44,544 [    INFO] [273/511] sub-110/sub-110_ses-Ca-VS-MB-THREE-TP-1.nwb: 3 issues
+2026-12-27 13:49:44,778 [    INFO] [274/511] sub-110/sub-110_ses-Ca-VS-MB-2.nwb: 3 issues
+2026-12-27 13:49:45,378 [    INFO] [275/511] sub-159/sub-159_ses-DAsensor-VS-VR-1.nwb: 3 issues
+2026-12-27 13:49:45,924 [    INFO] [276/511] sub-159/sub-159_ses-DAsensor-VS-VR-SPD-1.nwb: 3 issues
+2026-12-27 13:49:47,236 [    INFO] [277/511] sub-159/sub-159_ses-DAsensor-VS-VR-TP-PAUSE-1.nwb: 3 issues
+2026-12-27 13:49:48,228 [    INFO] [278/511] sub-3048/sub-3048_ses-SU-VR-OL-73.nwb: 4 issues
+2026-12-27 13:49:48,944 [    INFO] [279/511] sub-3048/sub-3048_ses-SU-VR-OL-74.nwb: 4 issues
+2026-12-27 13:49:49,511 [    INFO] [280/511] sub-3048/sub-3048_ses-SU-VR-ALL-OL-58.nwb: 4 issues
+2026-12-27 13:49:49,620 [    INFO] [281/511] sub-3048/sub-3048_ses-SU-VR-ALL-OL-55.nwb: 4 issues
+2026-12-27 13:49:50,067 [    INFO] [282/511] sub-3048/sub-3048_ses-SU-VR-ALL-TP-57.nwb: 4 issues
+2026-12-27 13:49:50,447 [    INFO] [283/511] sub-3048/sub-3048_ses-SU-VR-ALL-SPD-58.nwb: 4 issues
+2026-12-27 13:49:51,005 [    INFO] [284/511] sub-3048/sub-3048_ses-SU-VR-ALL-TP-56.nwb: 4 issues
+2026-12-27 13:49:52,311 [    INFO] [285/511] sub-3048/sub-3048_ses-SU-VR-ALL-TP-55.nwb: 4 issues
+2026-12-27 13:49:53,436 [    INFO] [286/511] sub-3048/sub-3048_ses-SU-VR-ALL-OL-57.nwb: 4 issues
+2026-12-27 13:49:53,799 [    INFO] [287/511] sub-3048/sub-3048_ses-SU-VR-OL-71.nwb: 4 issues
+2026-12-27 13:49:54,252 [    INFO] [288/511] sub-3048/sub-3048_ses-SU-VR-ALL-OL-56.nwb: 4 issues
+2026-12-27 13:49:54,746 [    INFO] [289/511] sub-3048/sub-3048_ses-SU-VR-OL-72.nwb: 4 issues
+2026-12-27 13:49:55,395 [    INFO] [290/511] sub-3048/sub-3048_ses-SU-VR-ALL-SPD-55.nwb: 4 issues
+2026-12-27 13:49:55,456 [    INFO] [291/511] sub-3048/sub-3048_ses-SU-VR-ALL-SPD-57.nwb: 4 issues
+2026-12-27 13:49:56,215 [    INFO] [292/511] sub-3048/sub-3048_ses-SU-VR-ALL-TP-58.nwb: 4 issues
+2026-12-27 13:49:57,429 [    INFO] [293/511] sub-3048/sub-3048_ses-SU-VR-ALL-SPD-56.nwb: 4 issues
+2026-12-27 13:49:58,323 [    INFO] [294/511] sub-3048/sub-3048_ses-SU-VR-OL-70.nwb: 4 issues
+2026-12-27 13:49:59,004 [    INFO] [295/511] sub-3048/sub-3048_ses-SU-VR-OL-75.nwb: 4 issues
+2026-12-27 13:49:59,176 [    INFO] [296/511] sub-272/sub-272_ses-Ca-VS-VR-BTW-TRACKS-REWSIZE-2.nwb: 3 issues
+2026-12-27 13:49:59,962 [    INFO] [297/511] sub-272/sub-272_ses-Ca-VS-VR-DYNSPD-3.nwb: 3 issues
+2026-12-27 13:50:00,360 [    INFO] [298/511] sub-133/sub-133_ses-Ca-VS-VR-SPD-10.nwb: 3 issues
+2026-12-27 13:50:00,796 [    INFO] [299/511] sub-133/sub-133_ses-Ca-VS-VR-TP-PAUSE-6.nwb: 3 issues
+2026-12-27 13:50:01,364 [    INFO] [300/511] sub-133/sub-133_ses-Ca-VS-VR-10.nwb: 3 issues
+2026-12-27 13:50:03,201 [    INFO] [301/511] sub-133/sub-133_ses-Ca-VS-VR-THREE-TP-10.nwb: 3 issues
+2026-12-27 13:50:03,772 [    INFO] [302/511] sub-133/sub-133_ses-Ca-VS-MB-8.nwb: 3 issues
+2026-12-27 13:50:03,888 [    INFO] [303/511] sub-215/sub-215_ses-DAsensor-VS-VR-THREE-TP-6.nwb: 3 issues
+2026-12-27 13:50:04,665 [    INFO] [304/511] sub-215/sub-215_ses-DAsensor-VS-VR-7.nwb: 3 issues
+2026-12-27 13:50:04,933 [    INFO] [305/511] sub-215/sub-215_ses-DAsensor-VS-VR-TP-PAUSE-7.nwb: 3 issues
+2026-12-27 13:50:05,893 [    INFO] [306/511] sub-215/sub-215_ses-DAsensor-VS-VR-SPD-7.nwb: 3 issues
+2026-12-27 13:50:06,370 [    INFO] [307/511] sub-271/sub-271_ses-Ca-VS-VR-CLOOP-PATTERN-1.nwb: 3 issues
+2026-12-27 13:50:07,173 [    INFO] [308/511] sub-241/sub-241_ses-Ca-VS-VR-BWD-TP-1.nwb: 3 issues
+2026-12-27 13:50:08,132 [    INFO] [309/511] sub-241/sub-241_ses-Ca-VS-VR-TP-BTW-TRACKS-1.nwb: 3 issues
+2026-12-27 13:50:09,421 [    INFO] [310/511] sub-241/sub-241_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-1.nwb: 3 issues
+2026-12-27 13:50:09,551 [    INFO] [311/511] sub-139/sub-139_ses-Ca-VS-VR-SPD-13.nwb: 3 issues
+2026-12-27 13:50:09,909 [    INFO] [312/511] sub-139/sub-139_ses-Ca-VS-MB-THREE-TP-7.nwb: 3 issues
+2026-12-27 13:50:10,385 [    INFO] [313/511] sub-139/sub-139_ses-Ca-VS-MB-SPD-8.nwb: 3 issues
+2026-12-27 13:50:10,782 [    INFO] [314/511] sub-139/sub-139_ses-Ca-VS-VR-THREE-TP-13.nwb: 3 issues
+2026-12-27 13:50:11,586 [    INFO] [315/511] sub-139/sub-139_ses-Ca-VS-VR-13.nwb: 3 issues
+2026-12-27 13:50:12,219 [    INFO] [316/511] sub-139/sub-139_ses-Ca-VS-MB-TP-PAUSE-6.nwb: 3 issues
+2026-12-27 13:50:13,245 [    INFO] [317/511] sub-139/sub-139_ses-Ca-VS-VR-TP-PAUSE-9.nwb: 3 issues
+2026-12-27 13:50:14,107 [    INFO] [318/511] sub-139/sub-139_ses-Ca-VS-MB-9.nwb: 3 issues
+2026-12-27 13:50:14,448 [    INFO] [319/511] sub-282/sub-282_ses-Ca-VS-VR-CLOOP-PATTERN-4.nwb: 3 issues
+2026-12-27 13:50:15,038 [    INFO] [320/511] sub-282/sub-282_ses-Ca-VS-VR-CLOOP-SOLID-4.nwb: 3 issues
+2026-12-27 13:50:15,300 [    INFO] [321/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-3.nwb: 4 issues
+2026-12-27 13:50:15,917 [    INFO] [322/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-10.nwb: 4 issues
+2026-12-27 13:50:16,775 [    INFO] [323/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-10.nwb: 4 issues
+2026-12-27 13:50:17,578 [    INFO] [324/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-4.nwb: 4 issues
+2026-12-27 13:50:18,313 [    INFO] [325/511] sub-3015/sub-3015_ses-SU-VR-OL-13.nwb: 4 issues
+2026-12-27 13:50:18,979 [    INFO] [326/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-12.nwb: 4 issues
+2026-12-27 13:50:19,282 [    INFO] [327/511] sub-3015/sub-3015_ses-SU-VR-OL-15.nwb: 4 issues
+2026-12-27 13:50:19,986 [    INFO] [328/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-13.nwb: 4 issues
+2026-12-27 13:50:20,334 [    INFO] [329/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-5.nwb: 4 issues
+2026-12-27 13:50:21,128 [    INFO] [330/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-5.nwb: 4 issues
+2026-12-27 13:50:21,704 [    INFO] [331/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-7.nwb: 4 issues
+2026-12-27 13:50:22,290 [    INFO] [332/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-6.nwb: 4 issues
+2026-12-27 13:50:23,273 [    INFO] [333/511] sub-3015/sub-3015_ses-SU-VR-OL-8.nwb: 4 issues
+2026-12-27 13:50:24,195 [    INFO] [334/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-12.nwb: 4 issues
+2026-12-27 13:50:24,258 [    INFO] [335/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-4.nwb: 4 issues
+2026-12-27 13:50:25,147 [    INFO] [336/511] sub-3015/sub-3015_ses-SU-VR-OL-7.nwb: 4 issues
+2026-12-27 13:50:25,270 [    INFO] [337/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-11.nwb: 4 issues
+2026-12-27 13:50:26,483 [    INFO] [338/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-7.nwb: 4 issues
+2026-12-27 13:50:26,567 [    INFO] [339/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-8.nwb: 4 issues
+2026-12-27 13:50:27,437 [    INFO] [340/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-12.nwb: 4 issues
+2026-12-27 13:50:28,659 [    INFO] [341/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-8.nwb: 4 issues
+2026-12-27 13:50:28,707 [    INFO] [342/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-2.nwb: 4 issues
+2026-12-27 13:50:29,384 [    INFO] [343/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-3.nwb: 4 issues
+2026-12-27 13:50:30,486 [    INFO] [344/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-9.nwb: 4 issues
+2026-12-27 13:50:30,668 [    INFO] [345/511] sub-3015/sub-3015_ses-SU-VR-OL-4.nwb: 4 issues
+2026-12-27 13:50:31,776 [    INFO] [346/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-2.nwb: 4 issues
+2026-12-27 13:50:32,133 [    INFO] [347/511] sub-3015/sub-3015_ses-SU-VR-OL-10.nwb: 4 issues
+2026-12-27 13:50:33,030 [    INFO] [348/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-11.nwb: 4 issues
+2026-12-27 13:50:33,465 [    INFO] [349/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-8.nwb: 4 issues
+2026-12-27 13:50:35,240 [    INFO] [350/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-11.nwb: 4 issues
+2026-12-27 13:50:35,491 [    INFO] [351/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-9.nwb: 4 issues
+2026-12-27 13:50:36,719 [    INFO] [352/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-9.nwb: 4 issues
+2026-12-27 13:50:36,813 [    INFO] [353/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-2.nwb: 4 issues
+2026-12-27 13:50:36,954 [    INFO] [354/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-3.nwb: 4 issues
+2026-12-27 13:50:37,885 [    INFO] [355/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-7.nwb: 4 issues
+2026-12-27 13:50:38,334 [    INFO] [356/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-6.nwb: 4 issues
+2026-12-27 13:50:39,111 [    INFO] [357/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-10.nwb: 4 issues
+2026-12-27 13:50:40,525 [    INFO] [358/511] sub-3015/sub-3015_ses-SU-VR-OL-12.nwb: 4 issues
+2026-12-27 13:50:41,181 [    INFO] [359/511] sub-3015/sub-3015_ses-SU-VR-OL-3.nwb: 4 issues
+2026-12-27 13:50:41,437 [    INFO] [360/511] sub-3015/sub-3015_ses-SU-VR-OL-14.nwb: 4 issues
+2026-12-27 13:50:42,050 [    INFO] [361/511] sub-3015/sub-3015_ses-SU-VR-OL-9.nwb: 4 issues
+2026-12-27 13:50:42,377 [    INFO] [362/511] sub-3015/sub-3015_ses-SU-VR-ALL-TP-13.nwb: 4 issues
+2026-12-27 13:50:42,883 [    INFO] [363/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-5.nwb: 4 issues
+2026-12-27 13:50:43,367 [    INFO] [364/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-13.nwb: 4 issues
+2026-12-27 13:50:44,121 [    INFO] [365/511] sub-3015/sub-3015_ses-SU-VR-OL-6.nwb: 4 issues
+2026-12-27 13:50:45,104 [    INFO] [366/511] sub-3015/sub-3015_ses-SU-VR-ALL-OL-4.nwb: 4 issues
+2026-12-27 13:50:46,545 [    INFO] [367/511] sub-3015/sub-3015_ses-SU-VR-ALL-SPD-6.nwb: 4 issues
+2026-12-27 13:50:46,762 [    INFO] [368/511] sub-3015/sub-3015_ses-SU-VR-OL-11.nwb: 4 issues
+2026-12-27 13:50:46,781 [    INFO] [369/511] sub-3015/sub-3015_ses-SU-VR-OL-5.nwb: 4 issues
+2026-12-27 13:50:47,683 [    INFO] [370/511] sub-132/sub-132_ses-Ca-VS-VR-9.nwb: 3 issues
+2026-12-27 13:50:47,904 [    INFO] [371/511] sub-132/sub-132_ses-Ca-VS-MB-TP-PAUSE-5.nwb: 3 issues
+2026-12-27 13:50:48,255 [    INFO] [372/511] sub-132/sub-132_ses-Ca-VS-MB-SPD-7.nwb: 3 issues
+2026-12-27 13:50:49,230 [    INFO] [373/511] sub-132/sub-132_ses-Ca-VS-VR-TP-PAUSE-5.nwb: 3 issues
+2026-12-27 13:50:49,805 [    INFO] [374/511] sub-132/sub-132_ses-Ca-VS-VR-THREE-TP-9.nwb: 3 issues
+2026-12-27 13:50:51,292 [    INFO] [375/511] sub-132/sub-132_ses-Ca-VS-MB-THREE-TP-6.nwb: 3 issues
+2026-12-27 13:50:51,902 [    INFO] [376/511] sub-132/sub-132_ses-Ca-VS-VR-SPD-9.nwb: 3 issues
+2026-12-27 13:50:52,004 [    INFO] [377/511] sub-132/sub-132_ses-Ca-VS-MB-7.nwb: 3 issues
+2026-12-27 13:50:52,541 [    INFO] [378/511] sub-273/sub-273_ses-Ca-VS-VR-BTW-TRACKS-REWSIZE-3.nwb: 3 issues
+2026-12-27 13:50:52,626 [    INFO] [379/511] sub-217/sub-217_ses-DAsensor-VS-VR-THREE-TP-7.nwb: 3 issues
+2026-12-27 13:50:53,138 [    INFO] [380/511] sub-217/sub-217_ses-DAsensor-VS-VR-8.nwb: 3 issues
+2026-12-27 13:50:53,863 [    INFO] [381/511] sub-217/sub-217_ses-DAsensor-VS-VR-SPD-8.nwb: 3 issues
+2026-12-27 13:50:54,655 [    INFO] [382/511] sub-217/sub-217_ses-DAsensor-VS-VR-TP-PAUSE-8.nwb: 3 issues
+2026-12-27 13:50:55,990 [    INFO] [383/511] sub-3053/sub-3053_ses-SU-VR-OL-77.nwb: 4 issues
+2026-12-27 13:50:56,979 [    INFO] [384/511] sub-3053/sub-3053_ses-SU-VR-ALL-TP-60.nwb: 4 issues
+2026-12-27 13:50:57,441 [    INFO] [385/511] sub-3053/sub-3053_ses-SU-VR-ALL-TP-59.nwb: 4 issues
+2026-12-27 13:50:57,677 [    INFO] [386/511] sub-3053/sub-3053_ses-SU-VR-ALL-OL-60.nwb: 4 issues
+2026-12-27 13:50:58,137 [    INFO] [387/511] sub-3053/sub-3053_ses-SU-VR-ALL-SPD-59.nwb: 4 issues
+2026-12-27 13:50:58,181 [    INFO] [388/511] sub-3053/sub-3053_ses-SU-VR-OL-78.nwb: 4 issues
+2026-12-27 13:50:59,716 [    INFO] [389/511] sub-3053/sub-3053_ses-SU-VR-ALL-SPD-60.nwb: 4 issues
+2026-12-27 13:51:00,036 [    INFO] [390/511] sub-3053/sub-3053_ses-SU-VR-OL-76.nwb: 4 issues
+2026-12-27 13:51:00,669 [    INFO] [391/511] sub-3053/sub-3053_ses-SU-VR-ALL-OL-59.nwb: 4 issues
+2026-12-27 13:51:01,662 [    INFO] [392/511] sub-127/sub-127_ses-Ca-VS-MB-SPD-5.nwb: 3 issues
+2026-12-27 13:51:02,319 [    INFO] [393/511] sub-127/sub-127_ses-Ca-VS-VR-THREE-TP-7.nwb: 3 issues
+2026-12-27 13:51:03,283 [    INFO] [394/511] sub-127/sub-127_ses-Ca-VS-VR-7.nwb: 3 issues
+2026-12-27 13:51:04,001 [    INFO] [395/511] sub-127/sub-127_ses-Ca-VS-MB-THREE-TP-4.nwb: 3 issues
+2026-12-27 13:51:04,298 [    INFO] [396/511] sub-127/sub-127_ses-Ca-VS-VR-TP-PAUSE-3.nwb: 3 issues
+2026-12-27 13:51:04,962 [    INFO] [397/511] sub-127/sub-127_ses-Ca-VS-MB-TP-PAUSE-3.nwb: 3 issues
+2026-12-27 13:51:05,802 [    INFO] [398/511] sub-127/sub-127_ses-Ca-VS-VR-SPD-7.nwb: 3 issues
+2026-12-27 13:51:06,521 [    INFO] [399/511] sub-127/sub-127_ses-Ca-VS-MB-5.nwb: 3 issues
+2026-12-27 13:51:07,647 [    INFO] [400/511] sub-3017/sub-3017_ses-SU-VR-ALL-SPD-14.nwb: 4 issues
+2026-12-27 13:51:08,193 [    INFO] [401/511] sub-3017/sub-3017_ses-SU-VR-ALL-TP-14.nwb: 4 issues
+2026-12-27 13:51:08,229 [    INFO] [402/511] sub-3017/sub-3017_ses-SU-VR-ALL-OL-14.nwb: 4 issues
+2026-12-27 13:51:09,101 [    INFO] [403/511] sub-209/sub-209_ses-DAsensor-VS-VR-2.nwb: 3 issues
+2026-12-27 13:51:09,565 [    INFO] [404/511] sub-3017/sub-3017_ses-SU-VR-OL-16.nwb: 4 issues
+2026-12-27 13:51:09,577 [    INFO] [405/511] sub-209/sub-209_ses-DAsensor-VS-VR-SPD-2.nwb: 3 issues
+2026-12-27 13:51:10,744 [    INFO] [406/511] sub-209/sub-209_ses-DAsensor-VS-VR-THREE-TP-1.nwb: 3 issues
+2026-12-27 13:51:11,092 [    INFO] [407/511] sub-209/sub-209_ses-DAsensor-VS-VR-TP-PAUSE-2.nwb: 3 issues
+2026-12-27 13:51:12,267 [    INFO] [408/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-68.nwb: 4 issues
+2026-12-27 13:51:12,968 [    INFO] [409/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-62.nwb: 4 issues
+2026-12-27 13:51:13,783 [    INFO] [410/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-77.nwb: 4 issues
+2026-12-27 13:51:13,925 [    INFO] [411/511] sub-3054/sub-3054_ses-SU-VR-OL-84.nwb: 4 issues
+2026-12-27 13:51:14,949 [    INFO] [412/511] sub-3054/sub-3054_ses-SU-VR-OL-100.nwb: 4 issues
+2026-12-27 13:51:15,472 [    INFO] [413/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-78.nwb: 4 issues
+2026-12-27 13:51:15,568 [    INFO] [414/511] sub-3054/sub-3054_ses-SU-VR-OL-101.nwb: 4 issues
+2026-12-27 13:51:16,317 [    INFO] [415/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-72.nwb: 4 issues
+2026-12-27 13:51:17,310 [    INFO] [416/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-69.nwb: 4 issues
+2026-12-27 13:51:17,900 [    INFO] [417/511] sub-3054/sub-3054_ses-SU-VR-OL-98.nwb: 4 issues
+2026-12-27 13:51:18,410 [    INFO] [418/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-65.nwb: 4 issues
+2026-12-27 13:51:19,145 [    INFO] [419/511] sub-3054/sub-3054_ses-SU-VR-OL-94.nwb: 4 issues
+2026-12-27 13:51:19,887 [    INFO] [420/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-73.nwb: 4 issues
+2026-12-27 13:51:20,780 [    INFO] [421/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-66.nwb: 4 issues
+2026-12-27 13:51:20,919 [    INFO] [422/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-64.nwb: 4 issues
+2026-12-27 13:51:21,701 [    INFO] [423/511] sub-3054/sub-3054_ses-SU-VR-OL-92.nwb: 4 issues
+2026-12-27 13:51:22,178 [    INFO] [424/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-78.nwb: 4 issues
+2026-12-27 13:51:22,566 [    INFO] [425/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-61.nwb: 4 issues
+2026-12-27 13:51:23,436 [    INFO] [426/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-70.nwb: 4 issues
+2026-12-27 13:51:23,888 [    INFO] [427/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-62.nwb: 4 issues
+2026-12-27 13:51:24,776 [    INFO] [428/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-75.nwb: 4 issues
+2026-12-27 13:51:25,717 [    INFO] [429/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-67.nwb: 4 issues
+2026-12-27 13:51:26,437 [    INFO] [430/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-75.nwb: 4 issues
+2026-12-27 13:51:26,573 [    INFO] [431/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-77.nwb: 4 issues
+2026-12-27 13:51:27,201 [    INFO] [432/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-74.nwb: 4 issues
+2026-12-27 13:51:27,533 [    INFO] [433/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-73.nwb: 4 issues
+2026-12-27 13:51:28,065 [    INFO] [434/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-61.nwb: 4 issues
+2026-12-27 13:51:28,869 [    INFO] [435/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-68.nwb: 4 issues
+2026-12-27 13:51:30,009 [    INFO] [436/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-71.nwb: 4 issues
+2026-12-27 13:51:30,924 [    INFO] [437/511] sub-3054/sub-3054_ses-SU-VR-OL-81.nwb: 4 issues
+2026-12-27 13:51:31,171 [    INFO] [438/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-68.nwb: 4 issues
+2026-12-27 13:51:31,383 [    INFO] [439/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-61.nwb: 4 issues
+2026-12-27 13:51:32,313 [    INFO] [440/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-65.nwb: 4 issues
+2026-12-27 13:51:32,962 [    INFO] [441/511] sub-3054/sub-3054_ses-SU-VR-OL-90.nwb: 4 issues
+2026-12-27 13:51:33,446 [    INFO] [442/511] sub-3054/sub-3054_ses-SU-VR-OL-87.nwb: 4 issues
+2026-12-27 13:51:33,726 [    INFO] [443/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-71.nwb: 4 issues
+2026-12-27 13:51:35,884 [    INFO] [444/511] sub-3054/sub-3054_ses-SU-VR-OL-102.nwb: 4 issues
+2026-12-27 13:51:36,752 [    INFO] [445/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-62.nwb: 4 issues
+2026-12-27 13:51:37,541 [    INFO] [446/511] sub-3054/sub-3054_ses-SU-VR-OL-83.nwb: 4 issues
+2026-12-27 13:51:37,598 [    INFO] [447/511] sub-3054/sub-3054_ses-SU-VR-OL-95.nwb: 4 issues
+2026-12-27 13:51:38,341 [    INFO] [448/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-63.nwb: 4 issues
+2026-12-27 13:51:38,355 [    INFO] [449/511] sub-3054/sub-3054_ses-SU-VR-OL-91.nwb: 4 issues
+2026-12-27 13:51:39,231 [    INFO] [450/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-76.nwb: 4 issues
+2026-12-27 13:51:39,565 [    INFO] [451/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-77.nwb: 4 issues
+2026-12-27 13:51:41,117 [    INFO] [452/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-67.nwb: 4 issues
+2026-12-27 13:51:41,220 [    INFO] [453/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-69.nwb: 4 issues
+2026-12-27 13:51:42,294 [    INFO] [454/511] sub-3054/sub-3054_ses-SU-VR-OL-99.nwb: 4 issues
+2026-12-27 13:51:42,838 [    INFO] [455/511] sub-3054/sub-3054_ses-SU-VR-OL-86.nwb: 4 issues
+2026-12-27 13:51:43,126 [    INFO] [456/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-73.nwb: 4 issues
+2026-12-27 13:51:43,260 [    INFO] [457/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-70.nwb: 4 issues
+2026-12-27 13:51:44,338 [    INFO] [458/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-72.nwb: 4 issues
+2026-12-27 13:51:44,414 [    INFO] [459/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-72.nwb: 4 issues
+2026-12-27 13:51:46,306 [    INFO] [460/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-64.nwb: 4 issues
+2026-12-27 13:51:46,464 [    INFO] [461/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-74.nwb: 4 issues
+2026-12-27 13:51:47,504 [    INFO] [462/511] sub-3054/sub-3054_ses-SU-VR-OL-85.nwb: 4 issues
+2026-12-27 13:51:47,559 [    INFO] [463/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-74.nwb: 4 issues
+2026-12-27 13:51:47,737 [    INFO] [464/511] sub-3054/sub-3054_ses-SU-VR-OL-96.nwb: 4 issues
+2026-12-27 13:51:47,895 [    INFO] [465/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-70.nwb: 4 issues
+2026-12-27 13:51:49,460 [    INFO] [466/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-66.nwb: 4 issues
+2026-12-27 13:51:49,539 [    INFO] [467/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-71.nwb: 4 issues
+2026-12-27 13:51:50,908 [    INFO] [468/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-76.nwb: 4 issues
+2026-12-27 13:51:51,312 [    INFO] [469/511] sub-3054/sub-3054_ses-SU-VR-OL-88.nwb: 4 issues
+2026-12-27 13:51:52,124 [    INFO] [470/511] sub-3054/sub-3054_ses-SU-VR-OL-89.nwb: 4 issues
+2026-12-27 13:51:52,872 [    INFO] [471/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-63.nwb: 4 issues
+2026-12-27 13:51:53,041 [    INFO] [472/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-75.nwb: 4 issues
+2026-12-27 13:51:53,430 [    INFO] [473/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-69.nwb: 4 issues
+2026-12-27 13:51:54,203 [    INFO] [474/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-63.nwb: 4 issues
+2026-12-27 13:51:54,621 [    INFO] [475/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-64.nwb: 4 issues
+2026-12-27 13:51:55,525 [    INFO] [476/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-65.nwb: 4 issues
+2026-12-27 13:51:56,034 [    INFO] [477/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-76.nwb: 4 issues
+2026-12-27 13:51:57,003 [    INFO] [478/511] sub-3054/sub-3054_ses-SU-VR-ALL-OL-66.nwb: 4 issues
+2026-12-27 13:51:57,339 [    INFO] [479/511] sub-3054/sub-3054_ses-SU-VR-OL-82.nwb: 4 issues
+2026-12-27 13:51:58,815 [    INFO] [480/511] sub-3054/sub-3054_ses-SU-VR-ALL-TP-78.nwb: 4 issues
+2026-12-27 13:51:58,933 [    INFO] [481/511] sub-3054/sub-3054_ses-SU-VR-ALL-SPD-67.nwb: 4 issues
+2026-12-27 13:51:59,722 [    INFO] [482/511] sub-3054/sub-3054_ses-SU-VR-OL-79.nwb: 4 issues
+2026-12-27 13:52:00,161 [    INFO] [483/511] sub-3054/sub-3054_ses-SU-VR-OL-93.nwb: 4 issues
+2026-12-27 13:52:01,183 [    INFO] [484/511] sub-3054/sub-3054_ses-SU-VR-OL-80.nwb: 4 issues
+2026-12-27 13:52:01,216 [    INFO] [485/511] sub-3054/sub-3054_ses-SU-VR-OL-97.nwb: 4 issues
+2026-12-27 13:52:01,719 [    INFO] [486/511] sub-244/sub-244_ses-Ca-VS-VR-BTW-TRACKS-FWD-TP-3.nwb: 3 issues
+2026-12-27 13:52:02,710 [    INFO] [487/511] sub-244/sub-244_ses-Ca-VS-VR-TP-BTW-TRACKS-3.nwb: 3 issues
+2026-12-27 13:52:03,958 [    INFO] [488/511] sub-108/sub-108_ses-Ca-VS-VR-THREE-TP-2.nwb: 3 issues
+2026-12-27 13:52:04,327 [    INFO] [489/511] sub-244/sub-244_ses-Ca-VS-VR-BWD-TP-3.nwb: 3 issues
+2026-12-27 13:52:05,143 [    INFO] [490/511] sub-108/sub-108_ses-Ca-VS-VR-2.nwb: 3 issues
+2026-12-27 13:52:05,328 [    INFO] [491/511] sub-108/sub-108_ses-Ca-VS-VR-SPD-2.nwb: 3 issues
+2026-12-27 13:52:06,080 [    INFO] [492/511] sub-213/sub-213_ses-DAsensor-VS-VR-SPD-5.nwb: 3 issues
+2026-12-27 13:52:06,337 [    INFO] [493/511] sub-213/sub-213_ses-DAsensor-VS-VR-5.nwb: 3 issues
+2026-12-27 13:52:06,727 [    INFO] [494/511] sub-213/sub-213_ses-DAsensor-VS-VR-TP-PAUSE-5.nwb: 3 issues
+2026-12-27 13:52:07,547 [    INFO] [495/511] sub-213/sub-213_ses-DAsensor-VS-VR-THREE-TP-4.nwb: 3 issues
+2026-12-27 13:52:09,047 [    INFO] [496/511] sub-214/sub-214_ses-DAsensor-VS-VR-TP-PAUSE-6.nwb: 3 issues
+2026-12-27 13:52:09,532 [    INFO] [497/511] sub-214/sub-214_ses-DAsensor-VS-VR-SPD-6.nwb: 3 issues
+2026-12-27 13:52:09,702 [    INFO] [498/511] sub-214/sub-214_ses-DAsensor-VS-VR-THREE-TP-5.nwb: 3 issues
+2026-12-27 13:52:10,147 [    INFO] [499/511] sub-214/sub-214_ses-DAsensor-VS-VR-6.nwb: 3 issues
+2026-12-27 13:52:10,955 [    INFO] [500/511] sub-124/sub-124_ses-Ca-VS-VR-6.nwb: 3 issues
+2026-12-27 13:52:11,337 [    INFO] [501/511] sub-124/sub-124_ses-Ca-VS-MB-THREE-TP-3.nwb: 3 issues
+2026-12-27 13:52:11,702 [    INFO] [502/511] sub-124/sub-124_ses-Ca-VS-VR-THREE-TP-6.nwb: 3 issues
+2026-12-27 13:52:12,408 [    INFO] [503/511] sub-124/sub-124_ses-Ca-VS-MB-SPD-4.nwb: 3 issues
+2026-12-27 13:52:13,816 [    INFO] [504/511] sub-124/sub-124_ses-Ca-VS-VR-TP-PAUSE-2.nwb: 3 issues
+2026-12-27 13:52:14,383 [    INFO] [505/511] sub-124/sub-124_ses-Ca-VS-VR-SPD-6.nwb: 3 issues
+2026-12-27 13:52:14,409 [    INFO] [506/511] sub-124/sub-124_ses-Ca-VS-MB-TP-PAUSE-2.nwb: 3 issues
+2026-12-27 13:52:14,689 [    INFO] [507/511] sub-124/sub-124_ses-Ca-VS-MB-4.nwb: 3 issues
+2026-12-27 13:52:15,178 [    INFO] [508/511] sub-218/sub-218_ses-DAsensor-VS-VR-9.nwb: 3 issues
+2026-12-27 13:52:15,497 [    INFO] [509/511] sub-218/sub-218_ses-DAsensor-VS-VR-TP-PAUSE-9.nwb: 3 issues
+2026-12-27 13:52:15,549 [    INFO] [510/511] sub-218/sub-218_ses-DAsensor-VS-VR-SPD-9.nwb: 3 issues
+2026-12-27 13:52:16,004 [    INFO] [511/511] sub-218/sub-218_ses-DAsensor-VS-VR-THREE-TP-8.nwb: 3 issues
+2026-12-27 13:52:17,632 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 2388
+By severity:
+  ERROR: 1031
+  WARNING: 846
+  INFO: 511
+By validator:
+  nwbinspector: 1877
+  dandi: 511
+By standard:
+  N/A: 1877
+  DANDI-LAYOUT: 511
+2026-12-27 13:52:17,636 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-13.46.34Z-4536.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-27 13:52:18,576 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-13.52.18Z-114485.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000251/000251/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000251/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-27T13:52:22+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000251 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000251 --output ./derivatives bash './code/run.sh' '.' '000251' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000251/draft/dandiset.yaml?versionId=_VFjFVIFqBDwOOxVje10LD0yG3qnOLPN'
+Log files location: ./logs/duct_
+Wall Clock Time: 353.748 sec
+Memory Peak Usage (RSS): 2.5 GB
+Memory Average Usage (RSS): 2.2 GB
+Virtual Memory Peak Usage (VSZ): 4.4 TB
+Virtual Memory Average Usage (VSZ): 725.8 GB
+Memory Peak Percentage: 14.40%
+Memory Average Percentage: 12.70%
+CPU Peak Usage: 490.10%
+Average CPU Usage: 271.77%
+
